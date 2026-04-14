@@ -1,0 +1,67 @@
+:root{
+--blanco:#ffffff;
+--negro:#212121;
+--primario:rgba(255,193,7,1);
+--secundario:#ed48cf;
+--gris:#757575;
+--fuente-principal:8rem;
+}
+
+html{
+font-size:62.5%;
+}
+
+body{
+font-size:16px;
+font-family:'krub', sans-serif;
+}
+
+.titulo{
+text-align:center;
+font-size:3.8rem;
+}
+
+.titulo span{
+font-size:2rem;
+}
+
+.nav-bg{
+background-color:var(--secundario);
+}
+
+.contenedor{
+max-width:120rem;
+margin:0 auto;
+}
+
+.navegacion-principal{
+padding:1rem;
+display:flex;
+
+/* Paso 1 habilite display:flex en la barra de navegacion-principal */
+/* flex-direction: column; */ /*Con flex-direction cambio a columnas */
+/* Paso 2 mueva los enlaces horizontalmente con justify-content:space-between;*/
+/* pruebe space-around */
+
+justify-content:space-between;
+}
+
+.navegacion-principal a{
+font-size:2rem;
+color:var(--blanco);
+text-decoration:none;
+font-weight:bold;
+
+/* Paso 2 aplique un font-weight de 700 */
+}
+
+.navegacion-principal a:hover{
+background-color:var(--primario);
+padding:1rem;
+color:var(--negro);
+
+/* Paso 3 agregar color de fondo al enlace mediante una pseudosubclase hover */
+}
+.hero{
+    background-image: url(hero.jpg);
+}
